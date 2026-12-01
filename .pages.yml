@@ -20,3 +20,73 @@ content:
       - name: youtube
         label: YouTube
         type: string
+
+  - name: about
+    label: Про мене
+    type: file
+    path: martynenko/src/content/about.json
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: cv
+        label: Резюме
+        type: rich-text
+      - name: articles
+        label: Публікації
+        type: rich-text
+      - name: projects
+        label: Проєкти
+        type: rich-text
+      - name: professionalDevelopment
+        label: Професійний розвиток
+        type: rich-text
+
+  - name: projects
+    label: Проєкти
+    type: file
+    path: martynenko/src/content/projects.json
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: items
+        label: Список проєктів
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Назва
+            type: string
+          - name: description
+            label: Опис
+            type: rich-text
+          - name: url
+            label: Посилання
+            type: string
+
+  - name: useful
+    label: Корисне
+    type: file
+    path: martynenko/src/content/useful.json
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: intro
+        label: Вступ
+        type: rich-text
+      - name: items
+        label: Ресурси
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Назва
+            type: string
+          - name: description
+            label: Опис
+            type: rich-text
+          - name: url
+            label: Посилання
+            type: string
