@@ -1,0 +1,22 @@
+
+content:
+  - name: home
+    label: Головна сторінка
+    type: file
+    path: martynenko/src/content/home.json
+    fields:
+      - name: title
+        label: Заголовок
+        type: string
+      - name: subtitle
+        label: Підзаголовок
+        type: string
+      - name: intro
+        label: Вступний текст
+        type: rich-text
+      - name: facebook
+        label: Facebook
+        type: string
+      - name: youtube
+        label: YouTube
+        type: string
