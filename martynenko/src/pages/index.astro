@@ -1,15 +1,14 @@
+
 ---
+import home from '../content/home.json';
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Ярослава Мартиненко — освітні проєкти</title>
-    <meta name="description" content="Освітні проєкти, математичні ресурси та професійна діяльність Ярослави Мартиненко." />
-  </head>
-  <body>
-    <h1>Ярослава Мартиненко</h1>
-    <p>Освіта · Математика · Фасилітація</p>
-  </body>
-</html>
+<BaseLayout title={home.title}>
+  <h1>{home.title}</h1>
+  <p>{home.subtitle}</p>
+  <p>{home.intro}</p>
+
+  {home.facebook && <p><a href={home.facebook}>Facebook</a></p>}
+  {home.youtube && <p><a href={home.youtube}>YouTube</a></p>}
+</BaseLayout>

@@ -1,0 +1,17 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import projects from '../content/projects.json';
+---
+
+<BaseLayout title={projects.title}>
+  <h1>{projects.title}</h1>
+
+  {projects.items.map((item) => (
+    <section>
+      <h2>{item.title}</h2>
+      <p>{item.description}</p>
+      {item.url && <p><a href={item.url}>Перейти до проєкту</a></p>}
+    </section>
+  ))}
+</BaseLayout>

@@ -1,0 +1,100 @@
+
+---
+const { title = 'Ярослава Мартиненко' } = Astro.props;
+---
+
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content="Освітні проєкти, математика та фасилітація" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header>
+      <a href="/">Ярослава Мартиненко</a>
+      <nav>
+        <a href="/">Головна</a>
+        <a href="/about">Про мене</a>
+        <a href="/projects">Проєкти</a>
+        <a href="/useful">Корисне</a>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer>
+      <p>© Ярослава Мартиненко</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #1c1c1c;
+    background: #ffffff;
+  }
+
+  header {
+    padding: 24px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  header > a {
+    font-size: 20px;
+    font-weight: bold;
+    color: #0041a5;
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    color: #1c1c1c;
+    text-decoration: none;
+  }
+
+  nav a:hover {
+    color: #0041a5;
+  }
+
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 6%;
+    min-height: 65vh;
+  }
+
+  footer {
+    padding: 24px 6%;
+    background: #fef0e8;
+    text-align: center;
+  }
+
+  @media (max-width: 600px) {
+    header {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    nav {
+      gap: 16px;
+    }
+  }
+</style>

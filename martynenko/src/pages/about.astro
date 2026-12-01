@@ -1,0 +1,29 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import about from '../content/about.json';
+---
+
+<BaseLayout title={about.title}>
+  <h1>{about.title}</h1>
+
+  <section>
+    <h2>Резюме</h2>
+    <p>{about.cv}</p>
+  </section>
+
+  <section>
+    <h2>Публікації</h2>
+    <p>{about.articles}</p>
+  </section>
+
+  <section>
+    <h2>Проєкти</h2>
+    <p>{about.projects}</p>
+  </section>
+
+  <section>
+    <h2>Професійний розвиток</h2>
+    <p>{about.professionalDevelopment}</p>
+  </section>
+</BaseLayout>

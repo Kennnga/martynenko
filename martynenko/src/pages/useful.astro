@@ -1,0 +1,18 @@
+
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import useful from '../content/useful.json';
+---
+
+<BaseLayout title={useful.title}>
+  <h1>{useful.title}</h1>
+  <p>{useful.intro}</p>
+
+  {useful.items.map((item) => (
+    <section>
+      <h2>{item.title}</h2>
+      <p>{item.description}</p>
+      {item.url && <p><a href={item.url}>Перейти</a></p>}
+    </section>
+  ))}
+</BaseLayout>
